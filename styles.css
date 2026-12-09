@@ -3,11 +3,6 @@ body {
   color: #0f172a;
   font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
   display: grid;
-  place-items: center;
-  align-content: center; /* Keeps stacked items grouped in the middle */
-  text-align: center;
-  min-height: 100vh;
-  margin: 0;
 }
 
 .btn {
